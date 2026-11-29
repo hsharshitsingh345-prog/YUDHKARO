@@ -398,7 +398,7 @@
           <p>शिकायत, आपत्ति या सामग्री हटाने के अनुरोध के लिए हमसे संपर्क करें: <a href="mailto:shivmbuilds@gmail.com">shivmbuilds@gmail.com</a></p>
           <p class="legal-agree">आगे बढ़ने का अर्थ है कि आप समझते हैं कि यह एक व्यंग्यात्मक खेल है।</p>
         </div>
-        <button id="legal-ok" type="button" class="ready">I UNDERSTAND · CONTINUE</button>
+        <button id="legal-ok" type="button" class="ready" onclick="document.getElementById('legal')?.remove(); try{localStorage.setItem('sansad-showdown:legal-v1','1')}catch(e){} document.documentElement.classList.add('legal-accepted');">I UNDERSTAND · CONTINUE</button>
       </div>
     </div>
 
