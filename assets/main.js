@@ -112,4 +112,4 @@ try {
     startFight: QO
   };
   window.dispatchEvent(new CustomEvent('fightkaro_ready'));
-} catch(e) { console.warn('Expose error:', e); }
+} catch {}

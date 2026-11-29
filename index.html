@@ -727,10 +727,7 @@
         });
 
         async function applyCustomNeta(targetSide) {
-          if (!window.__FIGHTKARO__) {
-            console.warn('Game engine initializing, please wait...');
-            return;
-          }
+          if (!window.__FIGHTKARO__) return;
           const FK = window.__FIGHTKARO__;
           const name = (document.getElementById('custom-name').value || 'APNA NETA').trim();
           const party = (document.getElementById('custom-party').value || 'Team Janata').trim();
@@ -772,9 +769,7 @@
                   FK.lO['custom_neta'].setFacePhoto(tex);
                 }
               }
-            } catch(e) {
-              console.warn('Texture load notice:', e);
-            }
+            } catch {}
           }
 
           // Hide modal
@@ -787,9 +782,7 @@
             } else {
               FK.selectP2('custom_neta');
             }
-          } catch(e) {
-            console.warn('Selection notice:', e);
-          }
+          } catch {}
         }
       })();
     </script>
