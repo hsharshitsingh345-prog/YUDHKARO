@@ -1,4 +1,4 @@
-// Sansad Showdown Service Worker
+// YUDHKARO Service Worker - Engineered by Harshit Singh
 self.addEventListener('install', (e) => {
   self.skipWaiting();
 });

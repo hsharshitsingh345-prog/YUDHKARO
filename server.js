@@ -103,5 +103,5 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`Sansad Showdown running at http://localhost:${PORT}/`);
+  console.log(`YUDHKARO running at http://localhost:${PORT}/ (Engineered by Harshit Singh)`);
 });

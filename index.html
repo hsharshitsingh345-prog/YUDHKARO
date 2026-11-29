@@ -31,34 +31,34 @@
     <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <meta name="apple-mobile-web-app-title" content="Sansad Showdown" />
-    <title>Sansad Showdown — Political Satire Fighter</title>
+    <meta name="apple-mobile-web-app-title" content="YUDHKARO" />
+    <title>YUDHKARO (युद्धकरो) — 3D Satire Fighting Game by Harshit Singh</title>
     <!-- What search engines and link previews (WhatsApp, X) show for the game. -->
-    <meta name="description" content="Sansad Showdown is a free political satire fighting game you play in your browser. Pick a parody neta, fight the computer, a friend online or ranked players, and finish the Operation Kohinoor story." />
+    <meta name="description" content="YUDHKARO (युद्धकरो) is a high-octane 3D political satire fighting game engineered by Harshit Singh. Pick from 18 parody netas or upload any photo to battle in 60-120 FPS WebGL 3D." />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://fightkaro.com/" />
+    <link rel="canonical" href="https://hsharshitsingh345-prog.github.io/YUDHKARO/" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Sansad Showdown" />
-    <meta property="og:title" content="Sansad Showdown — Political Satire Fighter" />
-    <meta property="og:description" content="A free 3D fighting game in your browser: parody netas, desi stages, online matches and the Operation Kohinoor story." />
-    <meta property="og:url" content="https://fightkaro.com/" />
-    <meta property="og:image" content="https://fightkaro.com/icon-512.png" />
+    <meta property="og:site_name" content="YUDHKARO" />
+    <meta property="og:title" content="YUDHKARO (युद्धकरो) — 3D Satire Fighting Game by Harshit Singh" />
+    <meta property="og:description" content="A free 3D fighting game in your browser: parody netas, real-time custom face photo projection, desi stages, and 60-120 FPS WebGL combat." />
+    <meta property="og:url" content="https://hsharshitsingh345-prog.github.io/YUDHKARO/" />
+    <meta property="og:image" content="./icon-512.png" />
     <meta name="twitter:card" content="summary" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "VideoGame",
-        "name": "Sansad Showdown",
-        "url": "https://fightkaro.com/",
-        "description": "Sansad Showdown is a free political satire fighting game you play in your browser. Pick a parody neta, fight the computer, a friend online or ranked players, and finish the Operation Kohinoor story.",
-        "genre": ["Fighting", "Satire"],
+        "name": "YUDHKARO",
+        "url": "https://hsharshitsingh345-prog.github.io/YUDHKARO/",
+        "description": "YUDHKARO is a high-octane 3D political satire fighting game engineered by Harshit Singh. Battle 18 parody netas or upload any photo into a 3D fighter.",
+        "genre": ["Fighting", "Satire", "3D Arcade"],
         "gamePlatform": "Web browser",
         "applicationCategory": "Game",
         "operatingSystem": "Any",
         "playMode": ["SinglePlayer", "MultiPlayer"],
-        "inLanguage": "en",
-        "image": "https://fightkaro.com/icon-512.png",
-        "author": { "@type": "Organization", "name": "Shivam Builds", "url": "https://fightkaro.com/about" },
+        "inLanguage": "en, hi",
+        "image": "./icon-512.png",
+        "author": { "@type": "Person", "name": "Harshit Singh", "url": "https://github.com/hsharshitsingh345-prog/YUDHKARO" },
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
       }
     </script>
@@ -154,7 +154,7 @@
     <div id="rotate" aria-live="polite">
       <div class="phone-icon"></div>
       <h2>ROTATE YOUR PHONE</h2>
-      <p>Sansad Showdown is played in landscape.</p>
+      <p>YUDHKARO is played in landscape.</p>
     </div>
 
     <!-- iPhone (Safari / Chrome): toolbars only collapse when the page scrolls. -->
@@ -165,11 +165,11 @@
       <button type="button" class="swipe-skip">Play with toolbar</button>
     </div>
 
-    <div id="loading" class="screen"><div class="logo">SANSAD <span>SHOWDOWN</span></div><p>Loading neta assets…</p><div class="load-bar"><i id="load-fill"></i></div></div>
+    <div id="loading" class="screen"><div class="logo">YUDH <span>KARO</span></div><p>Loading 3D neta assets…</p><div class="load-bar"><i id="load-fill"></i></div></div>
 
     <div id="title" class="screen hidden">
-      <h1 class="logo">SANSAD <span>SHOWDOWN</span></h1>
-      <div class="tag">THE GREAT KURSI FIGHT</div>
+      <h1 class="logo">YUDH <span>KARO</span></h1>
+      <div class="tag">THE GREAT SATIRE SHOWDOWN · BY HARSHIT SINGH</div>
       <button id="title-signin" type="button" hidden data-out="Sign in with Google" data-in=" · progress saved ✓" aria-label="Sign in to save your progress">
         <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
         <span class="label">Sign in with Google</span>
@@ -177,10 +177,15 @@
       <div class="press">PRESS ENTER / CLICK TO START</div>
       <div class="press-touch">TAP TO START</div>
       <div class="disclaimer">
-        <p class="about-game">A free 3D fighting game in your browser: pick a parody neta, beat the computer, a friend online or ranked players, and bring the Kohinoor home.</p>
+        <p class="about-game">High-octane 3D political satire fighting game engineered by Harshit Singh. Pick from 18 parody netas, upload your own photo to fight as a custom character, or battle CPU and online opponents at 60-120 FPS.</p>
         <span class="note-line">Political satire and parody. Not connected to or endorsed by any person or party.</span>
         <nav class="site-links" aria-label="About the game">
-          <a href="/about.html">About</a> · <a href="/how-to-play.html">How to play</a> · <a href="/fighters.html">Fighters</a> · <a href="/faq.html">FAQ</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a>
+          <button type="button" class="nav-modal-btn" data-modal="about-modal">About</button> · 
+          <button type="button" class="nav-modal-btn" data-modal="cs-help">How to play</button> · 
+          <button type="button" class="nav-modal-btn" data-modal="fighters-modal">Fighters</button> · 
+          <button type="button" class="nav-modal-btn" data-modal="faq-modal">FAQ</button> · 
+          <button type="button" class="nav-modal-btn" data-modal="privacy-modal">Privacy</button> · 
+          <a href="https://github.com/hsharshitsingh345-prog/YUDHKARO" target="_blank" rel="noopener noreferrer">GitHub</a>
         </nav>
       </div>
     </div>
@@ -222,25 +227,17 @@
       <header class="cs-head">
         <h1>SELECT YOUR NETA</h1>
       </header>
-      <a id="ig-link" href="https://www.instagram.com/shivmbuilds/" target="_blank" rel="noopener noreferrer" aria-label="Follow @shivmbuilds on Instagram">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <defs>
-            <linearGradient id="ig-grad" x1="0" y1="1" x2="1" y2="0">
-              <stop offset="0" stop-color="#feda75" /><stop offset="0.35" stop-color="#fa7e1e" /><stop offset="0.6" stop-color="#d62976" /><stop offset="1" stop-color="#4f5bd5" />
-            </linearGradient>
-          </defs>
-          <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#ig-grad)" />
-          <rect x="6.2" y="6.2" width="11.6" height="11.6" rx="3.6" fill="none" stroke="#fff" stroke-width="1.8" />
-          <circle cx="12" cy="12" r="2.9" fill="none" stroke="#fff" stroke-width="1.8" />
-          <circle cx="16.3" cy="7.7" r="1.05" fill="#fff" />
+      <a id="ig-link" href="https://github.com/hsharshitsingh345-prog/YUDHKARO" target="_blank" rel="noopener noreferrer" aria-label="Harshit Singh on GitHub">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="#ffe3a0" aria-hidden="true">
+          <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
         </svg>
-        <span>@shivmbuilds</span>
+        <span>Harshit Singh</span>
       </a>
       
       <button id="custom-face-btn" type="button" class="custom-neta-top-btn" aria-label="Upload any photo to turn them into a fighter">
         <span>📸</span><span>Upload Face · Custom Neta</span>
       </button>
-      <button id="support-btn" type="button" aria-label="Support the game with UPI"><span class="cup">☕</span><span>Buy me a chai · Support</span></button>
+      <a id="support-btn" href="https://github.com/hsharshitsingh345-prog/YUDHKARO" target="_blank" rel="noopener noreferrer" aria-label="Star YUDHKARO on GitHub"><span class="cup">⭐</span><span>Star YUDHKARO</span></a>
       <div class="sel-vs">VS</div>
 
       <button id="plate-p1" class="plate p1" type="button" aria-label="Choose your neta">
@@ -329,7 +326,7 @@
 
     <div id="pause" class="screen hidden">
       <h1>CHAI BREAK ☕</h1>
-      <p class="pause-sub">Sansad adjourned till further notice.</p>
+      <p class="pause-sub">Yudh adjourned till further notice.</p>
       <button id="resume-btn" class="big">RESUME</button>
       <button id="pause-sound-btn">SOUND: ON</button>
       <button id="pause-music-btn" type="button">MUSIC: ON</button>
@@ -378,14 +375,14 @@
         <h2 id="legal-title">SATIRE NOTICE · व्यंग्य सूचना</h2>
         <div class="legal-scroll" tabindex="0">
           <p class="legal-hi">यह एक व्यंग्यात्मक खेल है। इसमें दिखाए गए पात्र, संवाद और घटनाएं मनोरंजन, हास्य और सामाजिक टिप्पणी के उद्देश्य से काल्पनिक एवं अतिरंजित रूप में प्रस्तुत किए गए हैं। इन्हें वास्तविक घटनाओं या तथ्यों के रूप में न लें।</p>
-          <p>SANSAD SHOWDOWN / FIGHTKARO is a political satire and parody game created for entertainment, humour and social commentary. It is intended as an expression of creative freedom under Article 19(1)(a) of the Constitution of India, subject to applicable laws.</p>
+          <p>YUDHKARO (युद्धकरो) is an independent political satire and parody game created and engineered by Harshit Singh for entertainment, humour and social commentary. It is intended as an expression of creative freedom under Article 19(1)(a) of the Constitution of India, subject to applicable laws.</p>
           <ul>
             <li>All fictional dialogues, scenarios and headlines are satirical interpretations. They are not intended to represent factual statements or allegations.</li>
-            <li>This game is independently created and is not affiliated with, endorsed, sponsored by or connected to any political leader, political party, government body or news organisation.</li>
+            <li>This game is independently created and engineered by Harshit Singh. It is not affiliated with, endorsed, sponsored by or connected to any political leader, political party, government body or news organisation.</li>
             <li>The game does not intend to promote hatred, discriminate against any religion or community, or influence any election.</li>
             <li>The game contains fictional cartoon-style fighting and exaggerated violence. Please do not imitate it in real life.</li>
             <li>Any resemblance to real persons or events is used in a satirical context and should not be interpreted as a factual representation.</li>
-            <li>For complaints, concerns or removal requests, please contact: <a href="mailto:shivmbuilds@gmail.com">shivmbuilds@gmail.com</a></li>
+            <li>For complaints, concerns or feedback, please contact: <a href="mailto:hsharshitsingh345@gmail.com">hsharshitsingh345@gmail.com</a></li>
           </ul>
           <p class="legal-agree">By continuing, you acknowledge that this is a work of political satire and parody.</p>
           <hr />
@@ -395,7 +392,7 @@
           <p>इस खेल का उद्देश्य किसी भी प्रकार की नफरत फैलाना, किसी धर्म या समुदाय के साथ भेदभाव करना या किसी चुनाव को प्रभावित करना नहीं है।</p>
           <p>इसमें काल्पनिक कार्टून हिंसा और अतिरंजित लड़ाई दिखाई गई है। कृपया इसकी नकल वास्तविक जीवन में न करें।</p>
           <p>वास्तविक व्यक्तियों या घटनाओं से कोई भी समानता व्यंग्य के संदर्भ में है और इसे वास्तविक तथ्यों के रूप में न समझें।</p>
-          <p>शिकायत, आपत्ति या सामग्री हटाने के अनुरोध के लिए हमसे संपर्क करें: <a href="mailto:shivmbuilds@gmail.com">shivmbuilds@gmail.com</a></p>
+          <p>शिकायत, आपत्ति या सुझाव के लिए हमसे संपर्क करें: <a href="mailto:hsharshitsingh345@gmail.com">hsharshitsingh345@gmail.com</a></p>
           <p class="legal-agree">आगे बढ़ने का अर्थ है कि आप समझते हैं कि यह एक व्यंग्यात्मक खेल है।</p>
         </div>
         <button id="legal-ok" type="button" class="ready" onclick="document.getElementById('legal')?.remove(); try{localStorage.setItem('sansad-showdown:legal-v1','1')}catch(e){} document.documentElement.classList.add('legal-accepted');">I UNDERSTAND · CONTINUE</button>
@@ -456,54 +453,206 @@
       </div>
     </div>
 
+    <!-- About Modal -->
+    <div id="about-modal" class="info-modal hidden" role="dialog" aria-modal="true" aria-labelledby="about-title">
+      <div class="custom-card info-card">
+        <div class="custom-head">
+          <h2 id="about-title">ABOUT YUDHKARO · युद्धकरो</h2>
+          <button type="button" class="custom-close-btn modal-close-trigger" aria-label="Close">&times;</button>
+        </div>
+        <div class="custom-body info-body">
+          <div class="creator-badge">
+            <span class="badge-role">CREATOR & LEAD DEVELOPER</span>
+            <span class="badge-name">Harshit Singh</span>
+          </div>
+          <p class="info-text">
+            <b>YUDHKARO</b> is an original, high-octane 3D political satire fighting game engineered by Harshit Singh. Built with an Indian street arcade aesthetic, neon saffron/gold styling, and locked 60–120 FPS WebGL performance.
+          </p>
+          <div class="feature-bullets">
+            <div class="f-bullet">
+              <span class="f-icon">📸</span>
+              <div>
+                <b>Custom 3D Photo-to-Neta Projection</b>
+                <small>Upload any face portrait to dynamically inject a custom 3D warrior into the ring with dynamic texture projection.</small>
+              </div>
+            </div>
+            <div class="f-bullet">
+              <span class="f-icon">⚔️</span>
+              <div>
+                <b>18 Parody Netas & Cinematic Supers</b>
+                <small>Authentic Hindi dialogues, signature supers (Masterstroke, Mohabbat Ki Dukan, Bulldozer Slam), and fluid combo chains.</small>
+              </div>
+            </div>
+            <div class="f-bullet">
+              <span class="f-icon">⚡</span>
+              <div>
+                <b>Zero-Lag 60-120 FPS WebGL Engine</b>
+                <small>Optimized Three.js geometry, Draco WASM decoding, and GPU layer isolation for ultra-responsive low-latency combat.</small>
+              </div>
+            </div>
+          </div>
+          <div class="info-footer-note">
+            <span>Source & Updates: </span>
+            <a href="https://github.com/hsharshitsingh345-prog/YUDHKARO" target="_blank" rel="noopener noreferrer">github.com/hsharshitsingh345-prog/YUDHKARO</a>
+          </div>
+        </div>
+        <div class="custom-foot">
+          <button type="button" class="custom-action-btn primary modal-close-trigger">LET'S FIGHT ⚔️</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fighters Modal -->
+    <div id="fighters-modal" class="info-modal hidden" role="dialog" aria-modal="true" aria-labelledby="fighters-title">
+      <div class="custom-card info-card fighters-card">
+        <div class="custom-head">
+          <h2 id="fighters-title">WARRIOR ROSTER · 18 NETAS</h2>
+          <button type="button" class="custom-close-btn modal-close-trigger" aria-label="Close">&times;</button>
+        </div>
+        <div class="custom-body info-body">
+          <div class="roster-grid-preview">
+            <div class="roster-item custom-highlight"><span class="r-ico">📸</span><b>CUSTOM NETA</b><small>Upload Any Face</small></div>
+            <div class="roster-item"><span class="r-ico">🦁</span><b>MITRAMAN</b><small>Masterstroke</small></div>
+            <div class="roster-item"><span class="r-ico">🏃</span><b>YATRA BOY</b><small>Mohabbat Dukan</small></div>
+            <div class="roster-item"><span class="r-ico">🚜</span><b>DOZER DADA</b><small>Bulldozer Charge</small></div>
+            <div class="roster-item"><span class="r-ico">🦅</span><b>TARIFF TAAU</b><small>Border Wall</small></div>
+            <div class="roster-item"><span class="r-ico">🔍</span><b>FACT BHAI</b><small>Data Laser</small></div>
+            <div class="roster-item"><span class="r-ico">🛢️</span><b>TEL TSAR</b><small>Siberian Storm</small></div>
+            <div class="roster-item"><span class="r-ico">👑</span><b>MELODI</b><small>Diplomatic Blast</small></div>
+            <div class="roster-item"><span class="r-ico">🏛️</span><b>DIDI</b><small>Poriborton Strike</small></div>
+          </div>
+          <p class="roster-note">+ 9 more bosses, secret unlockables, and Operation Kohinoor story fighters!</p>
+        </div>
+        <div class="custom-foot">
+          <button type="button" class="custom-action-btn primary modal-close-trigger">CHOOSE YOUR FIGHTER ⚔️</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ Modal -->
+    <div id="faq-modal" class="info-modal hidden" role="dialog" aria-modal="true" aria-labelledby="faq-title">
+      <div class="custom-card info-card">
+        <div class="custom-head">
+          <h2 id="faq-title">FREQUENTLY ASKED QUESTIONS</h2>
+          <button type="button" class="custom-close-btn modal-close-trigger" aria-label="Close">&times;</button>
+        </div>
+        <div class="custom-body info-body">
+          <div class="faq-list">
+            <div class="faq-item">
+              <b>Q: How do I turn myself or someone else into a fighter?</b>
+              <p>Click "Upload Face · Custom Neta" on the character select screen. Upload any portrait photo, enter name and signature super move, and jump straight into 3D combat!</p>
+            </div>
+            <div class="faq-item">
+              <b>Q: How do I trigger Super Moves?</b>
+              <p>Fill up your SHAKTI meter during battle by landing combos. Press <b>L</b> or <b>Space</b> on desktop, or tap the glowing <b>SUPER</b> button on mobile.</p>
+            </div>
+            <div class="faq-item">
+              <b>Q: Can I battle my friends online?</b>
+              <p>Yes! Click "PLAY WITH A FRIEND", host a room, and share your 4-digit code or link over WhatsApp for peer-to-peer WebRTC combat.</p>
+            </div>
+          </div>
+        </div>
+        <div class="custom-foot">
+          <button type="button" class="custom-action-btn primary modal-close-trigger">CLOSE</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Privacy Modal -->
+    <div id="privacy-modal" class="info-modal hidden" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+      <div class="custom-card info-card">
+        <div class="custom-head">
+          <h2 id="privacy-title">PRIVACY & LOCAL PROCESSING</h2>
+          <button type="button" class="custom-close-btn modal-close-trigger" aria-label="Close">&times;</button>
+        </div>
+        <div class="custom-body info-body">
+          <p class="info-text">
+            <b>100% Client-Side Architecture</b><br />
+            YUDHKARO is built with complete respect for user privacy:
+          </p>
+          <ul class="privacy-list">
+            <li>Your uploaded photos are processed 100% locally inside your browser's HTML5 Canvas memory.</li>
+            <li>No face photos or personal data are ever uploaded, recorded, or sent to external servers.</li>
+            <li>Game progress and stats are stored strictly inside your browser's local storage.</li>
+            <li>Online friend matches use direct WebRTC peer-to-peer connections.</li>
+          </ul>
+        </div>
+        <div class="custom-foot">
+          <button type="button" class="custom-action-btn primary modal-close-trigger">UNDERSTOOD</button>
+        </div>
+      </div>
+    </div>
+
     <!-- Custom Styling & Interaction Glue -->
     <style>
+      .site-links button {
+        background: transparent;
+        border: none;
+        color: #ffb703;
+        cursor: pointer;
+        font-family: inherit;
+        font-size: 13px;
+        padding: 2px 4px;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        transition: color 0.12s, transform 0.12s;
+        will-change: transform;
+      }
+      .site-links button:hover {
+        color: #ffffff;
+        transform: translateY(-1px);
+      }
       .custom-neta-top-btn {
-        position: absolute;
-        top: 18px;
-        right: 180px;
-        z-index: 25;
+        position: fixed;
+        top: 12px;
+        right: 68px;
+        z-index: 60;
         background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
         border: 1px solid #ffedd5;
         color: #ffffff;
         font-family: 'Teko', sans-serif;
-        font-size: 20px;
+        font-size: 19px;
         font-weight: 700;
         letter-spacing: 1px;
         text-transform: uppercase;
-        padding: 6px 16px;
-        border-radius: 6px;
+        height: 44px;
+        padding: 0 16px;
+        border-radius: 22px;
         cursor: pointer;
         display: flex;
         align-items: center;
         gap: 8px;
         box-shadow: 0 4px 15px rgba(245, 158, 11, 0.45);
-        transition: transform 0.15s, box-shadow 0.15s;
+        transition: transform 0.15s cubic-bezier(0.2, 0.9, 0.3, 1), opacity 0.15s;
+        will-change: transform;
+        transform: translateZ(0);
       }
       .custom-neta-top-btn:hover {
-        transform: scale(1.04);
-        box-shadow: 0 6px 20px rgba(245, 158, 11, 0.65);
+        transform: scale(1.04) translateZ(0);
+        opacity: 0.95;
       }
       @media (max-width: 680px) {
         .custom-neta-top-btn {
-          top: 52px;
-          right: 10px;
-          font-size: 16px;
-          padding: 4px 10px;
+          top: 10px;
+          right: 56px;
+          font-size: 15px;
+          height: 38px;
+          padding: 0 10px;
         }
       }
-      .custom-modal {
+      .custom-modal, .info-modal {
         position: fixed;
         inset: 0;
         z-index: 1000;
-        background: rgba(10, 8, 7, 0.88);
-        backdrop-filter: blur(8px);
+        background: rgba(10, 7, 5, 0.94);
         display: flex;
         align-items: center;
         justify-content: center;
         padding: 20px;
+        transform: translateZ(0);
+        will-change: opacity;
       }
-      .custom-modal.hidden {
+      .custom-modal.hidden, .info-modal.hidden {
         display: none !important;
       }
       .custom-card {
@@ -516,6 +665,11 @@
         overflow: hidden;
         display: flex;
         flex-direction: column;
+        transform: translateZ(0);
+        will-change: transform;
+      }
+      .fighters-card {
+        max-width: 580px;
       }
       .custom-head {
         display: flex;
@@ -539,12 +693,20 @@
         font-size: 26px;
         cursor: pointer;
         line-height: 1;
+        transition: color 0.15s, transform 0.15s;
+        will-change: transform;
+      }
+      .custom-close-btn:hover {
+        color: #ffffff;
+        transform: scale(1.15);
       }
       .custom-body {
         padding: 18px;
         display: flex;
         flex-direction: column;
         gap: 14px;
+        max-height: 70vh;
+        overflow-y: auto;
       }
       .custom-upload-zone {
         border: 2px dashed #f59e0b;
@@ -555,7 +717,7 @@
         align-items: center;
         gap: 16px;
         cursor: pointer;
-        transition: background 0.2s, border-color 0.2s;
+        transition: background 0.15s, border-color 0.15s;
       }
       .custom-upload-zone:hover {
         background: rgba(245, 158, 11, 0.16);
@@ -634,6 +796,11 @@
         cursor: pointer;
         border: none;
         font-weight: 700;
+        transition: transform 0.15s, opacity 0.15s;
+        will-change: transform;
+      }
+      .custom-action-btn:hover {
+        transform: scale(1.02);
       }
       .custom-action-btn.primary {
         background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
@@ -643,6 +810,133 @@
       .custom-action-btn.secondary {
         background: #334155;
         color: #ffffff;
+      }
+      /* Info Modals Styling */
+      .creator-badge {
+        display: inline-flex;
+        flex-direction: column;
+        background: rgba(245, 158, 11, 0.12);
+        border: 1px solid #f59e0b;
+        border-radius: 8px;
+        padding: 6px 14px;
+        align-self: flex-start;
+      }
+      .badge-role {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        color: #f59e0b;
+        font-weight: 700;
+      }
+      .badge-name {
+        font-family: 'Teko', sans-serif;
+        font-size: 22px;
+        color: #ffffff;
+        line-height: 1;
+        letter-spacing: 1px;
+      }
+      .info-text {
+        font-size: 14px;
+        line-height: 1.45;
+        color: #d1c7b7;
+      }
+      .feature-bullets {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .f-bullet {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        background: rgba(0, 0, 0, 0.4);
+        padding: 10px 12px;
+        border-radius: 6px;
+        border-left: 3px solid #f59e0b;
+      }
+      .f-icon {
+        font-size: 22px;
+        line-height: 1;
+      }
+      .f-bullet b {
+        display: block;
+        color: #ffffff;
+        font-size: 14px;
+      }
+      .f-bullet small {
+        color: #a89f91;
+        font-size: 12px;
+      }
+      .info-footer-note {
+        font-size: 12px;
+        color: #a89f91;
+      }
+      .info-footer-note a {
+        color: #ffb703;
+        text-decoration: underline;
+      }
+      .roster-grid-preview {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+      }
+      .roster-item {
+        background: #241710;
+        border: 1px solid #3d2618;
+        border-radius: 6px;
+        padding: 8px 6px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2px;
+      }
+      .roster-item.custom-highlight {
+        border-color: #f59e0b;
+        background: rgba(245, 158, 11, 0.15);
+      }
+      .roster-item .r-ico {
+        font-size: 22px;
+      }
+      .roster-item b {
+        font-family: 'Teko', sans-serif;
+        font-size: 16px;
+        color: #ffffff;
+        letter-spacing: 0.5px;
+      }
+      .roster-item small {
+        font-size: 10px;
+        color: #f59e0b;
+      }
+      .roster-note {
+        font-size: 12px;
+        color: #a89f91;
+        text-align: center;
+        margin-top: 4px;
+      }
+      .faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .faq-item b {
+        color: #ff9933;
+        font-size: 14px;
+        display: block;
+        margin-bottom: 2px;
+      }
+      .faq-item p {
+        color: #d1c7b7;
+        font-size: 13px;
+        line-height: 1.4;
+      }
+      .privacy-list {
+        padding-left: 20px;
+        color: #d1c7b7;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+      .privacy-list li {
+        margin-bottom: 6px;
       }
     </style>
 
@@ -724,6 +1018,31 @@
 
           document.getElementById('btn-custom-play-1p').addEventListener('click', () => applyCustomNeta('p1'));
           document.getElementById('btn-custom-play-cpu').addEventListener('click', () => applyCustomNeta('p2'));
+
+          // In-page navigation modals (About, How to play, Fighters, FAQ, Privacy)
+          document.querySelectorAll('.nav-modal-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+              e.preventDefault();
+              const modalId = btn.getAttribute('data-modal');
+              const modal = document.getElementById(modalId);
+              if (modal) modal.classList.remove('hidden');
+            });
+          });
+
+          // Modal close triggers
+          document.querySelectorAll('.modal-close-trigger').forEach(btn => {
+            btn.addEventListener('click', () => {
+              const modal = btn.closest('.info-modal') || btn.closest('.custom-modal') || btn.closest('.cs-help');
+              if (modal) modal.classList.add('hidden');
+            });
+          });
+
+          // Click backdrop overlay to close modal
+          document.querySelectorAll('.info-modal, .custom-modal').forEach(modal => {
+            modal.addEventListener('click', (e) => {
+              if (e.target === modal) modal.classList.add('hidden');
+            });
+          });
         });
 
         async function applyCustomNeta(targetSide) {
